@@ -1,3 +1,3 @@
-## Hi there 👋
+## Hi there 👋 I'm Emanuel Souza
 
-Eu sou Emanuel Souza, um desenvolvedor apto à fazer oque tem que ser feito.
+Um desenvolvedor apto à fazer oque tem que ser feito.
