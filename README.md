@@ -6,4 +6,4 @@ Apaixonado por tecnologia e programação. Estou sempre buscando aprimorar meus 
 
 📂 Projetos
 
-No meu GitHub você encontrará projetos práticos desenvolvidos durante minha jornada de aprendizado, envolvendo desenvolvimento web, lógica de programação e aplicações com JavaScript.
+No meu GitHub você encontrará projetos práticos desenvolvidos durante minha jornada de aprendizado, envolvendo desenvolvimento web e mobile, lógica de programação e aplicações com JavaScript.
